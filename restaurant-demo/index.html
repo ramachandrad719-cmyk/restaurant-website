@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MATI – The Taste of Odisha. A warm editorial dining showcase celebrating traditional Odia cuisine—from Pakhala Bhata and Dalma to Chhena Poda and Rasabali.">
+  <meta name="theme-color" content="#38291F">
+  <meta property="og:title" content="MATI – The Taste of Odisha | Traditional Odia Cuisine">
+  <meta property="og:description" content="Experience the soul of Odia cuisine—traditional thalis, Pakhala Bhata, Dalma, Chhena Poda, and seasonal Odia flavours.">
+  <meta property="og:type" content="website">
+  <title>MATI – The Taste of Odisha | Traditional Odia Cuisine</title>
+
+  <!-- Inline SVG Favicon: Terracotta & Turmeric Gold Odia Emblem -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2338291F'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23D5A34A' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8F3E9' font-family='Georgia, serif' font-weight='700' font-size='26'%3EM%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Playfair Display & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="MATI – The Taste of Odisha Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="#A9573A" stroke-width="1.25"/>
+            <circle cx="20" cy="20" r="14.5" stroke="#D5A34A" stroke-width="0.9" stroke-dasharray="2.5 2.5"/>
+            <path d="M11 21C11 26.5 15 30 20 30C25 30 29 26.5 29 21H11Z" fill="#A9573A"/>
+            <path d="M16.5 16.5C16.5 14.8 18 14 18 12.5M20 16.5C20 14.5 21.5 13.8 21.5 12M23.5 16.5C23.5 14.8 25 14 25 12.5" stroke="#38291F" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">MATI</span>
+          <span class="brand-tagline">THE TASTE OF ODISHA</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#story" class="nav-link">Our Story</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#specialties" class="nav-link">Specialties</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservation" class="btn btn-primary btn-sm header-cta">Reserve a Table</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Accessible Mobile Navigation Drawer -->
+  <div class="mobile-nav" id="mobile-nav" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true" hidden>
+    <div class="mobile-nav-backdrop" id="mobile-nav-backdrop"></div>
+    <nav class="mobile-nav-panel" aria-label="Mobile Navigation">
+      <div class="mobile-nav-header">
+        <div class="brand-text">
+          <span class="brand-name">MATI</span>
+          <span class="brand-tagline">THE TASTE OF ODISHA</span>
+        </div>
+        <button
+          type="button"
+          class="mobile-nav-close"
+          id="mobile-nav-close"
+          aria-label="Close navigation menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#story" class="mobile-nav-link">Our Story</a></li>
+        <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+        <li><a href="#specialties" class="mobile-nav-link">Specialties</a></li>
+        <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+
+      <div class="mobile-nav-footer">
+        <p class="mobile-demo-note">Bhubaneswar, Odisha (Portfolio Demo)</p>
+        <a href="#reservation" class="btn btn-primary btn-full mobile-nav-cta">Reserve a Table</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="home" tabindex="-1" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content" data-reveal>
+          <div class="hero-kicker">
+            <span class="jhoti-motif" aria-hidden="true">
+              <svg width="28" height="14" viewBox="0 0 28 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 7C4.5 2 9.5 2 14 7C18.5 12 23.5 12 27 7" stroke="#A9573A" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="14" cy="7" r="2" fill="#D5A34A"/>
+                <circle cx="5" cy="7" r="1.2" fill="#536B45"/>
+                <circle cx="23" cy="7" r="1.2" fill="#536B45"/>
+              </svg>
+            </span>
+            <span>TRADITIONAL ODIA HOSPITALITY</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            Experience the Soul of Odia Cuisine
+          </h1>
+
+          <p class="hero-subtitle">
+            From traditional Pakhala Bhata to the comforting flavours of Dalma, discover the warmth and richness of Odisha on every plate.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">
+              <span>Explore Our Menu</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#story" class="btn btn-outline">Discover Our Story</a>
+          </div>
+
+          <div class="hero-pillars" aria-label="Culinary Highlights">
+            <div class="hero-pillar">
+              <span class="pillar-title">Slow-Cooked</span>
+              <span class="pillar-desc">Gentle tempering &amp; earthen warmth</span>
+            </div>
+            <div class="hero-pillar-sep" aria-hidden="true"></div>
+            <div class="hero-pillar">
+              <span class="pillar-title">Seasonal Produce</span>
+              <span class="pillar-desc">Coastal &amp; heartland ingredients</span>
+            </div>
+            <div class="hero-pillar-sep" aria-hidden="true"></div>
+            <div class="hero-pillar">
+              <span class="pillar-title">Authentic Sweets</span>
+              <span class="pillar-desc">Caramelized chhena &amp; festive pithas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media" data-reveal>
+          <div class="hero-image-frame">
+            <!-- Subtle Odisha Jhoti Chita geometric corner accent -->
+            <div class="frame-ornament frame-ornament-top" aria-hidden="true">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M2 32C2 15.4 15.4 2 32 2" stroke="#D5A34A" stroke-width="1.5"/>
+                <path d="M10 32C10 19.8 19.8 10 32 10" stroke="#A9573A" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="14" cy="14" r="2.2" fill="#D5A34A"/>
+              </svg>
+            </div>
+            <img
+              src="assets/images/hero-food.jpg"
+              alt="Traditional Odia thali served on a brass platter with banana leaf, steamed rice, golden dal, vegetables, and crisp papad"
+              class="hero-img"
+              width="1280"
+              height="1707"
+            >
+            <div class="hero-image-caption">
+              <span class="caption-badge">Kansa &amp; Banana Leaf</span>
+              <p>A ceremonial spread of everyday comfort and coastal celebration.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultural Jhoti Separator -->
+    <div class="cultural-divider" aria-hidden="true">
+      <div class="container cultural-divider-inner">
+        <span class="divider-rule"></span>
+        <svg width="36" height="20" viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 2L22 10L18 18L14 10L18 2Z" stroke="#A9573A" stroke-width="1.25"/>
+          <circle cx="18" cy="10" r="2.2" fill="#D5A34A"/>
+          <circle cx="6" cy="10" r="1.5" fill="#536B45"/>
+          <circle cx="30" cy="10" r="1.5" fill="#536B45"/>
+        </svg>
+        <span class="divider-rule"></span>
+      </div>
+    </div>
+
+    <!-- Our Story Section -->
+    <section class="section section-soft" id="story" tabindex="-1" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-media" data-reveal>
+            <div class="story-photo-wrap">
+              <img
+                src="assets/images/story-dining.jpg"
+                alt="Traditional Eastern Indian meal served on a gleaming brass plate with steamed rice and regional curries"
+                class="story-img"
+                width="1280"
+                height="1707"
+                loading="lazy"
+              >
+              <div class="story-badge-card">
+                <span class="story-badge-label">Mati — Earthen Roots</span>
+                <p>Honouring unhurried kitchens, balanced spices, and the quiet joy of a shared meal.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="story-content" data-reveal>
+            <span class="decorative-label">ROOTED IN ODISHA</span>
+            <h2 class="section-title" id="story-heading">
+              A Taste of Tradition, Served with Love
+            </h2>
+
+            <div class="story-copy">
+              <p>
+                In Odisha, cooking begins long before the flame is lit—it starts with respect for the harvest, the rhythm of the seasons, and the belief that food tastes best when prepared with patience. Known gently as <em>Mati</em>, meaning earth, our concept celebrates the clay hearths, sun-dried lentil dumplings, and humble kitchen traditions that define Odia homes.
+              </p>
+              <p>
+                Unlike heavy, spice-laden dishes, traditional Odia cuisine lets every vegetable, grain, and coastal catch speak clearly. Fragrant <em>Panch Phutana</em> five-spice tempering, stone-ground mustard <em>Besara</em>, wholesome <em>Dalma</em>, and cooling bowls of fermented <em>Pakhala Bhata</em> come together in comforting harmony.
+              </p>
+              <p>
+                Whether gathering over a midday thali or ending an evening with caramelized <em>Chhena Poda</em> and cardamom-scented <em>Rasabali</em>, every plate is crafted to evoke the warmth and generosity of Odia hospitality.
+              </p>
+            </div>
+
+            <div class="story-highlights">
+              <div class="story-stat">
+                <span class="stat-accent">Panch Phutana</span>
+                <p>Signature five-spice tempering of cumin, mustard, fenugreek, fennel, and nigella.</p>
+              </div>
+              <div class="story-stat">
+                <span class="stat-accent">Zero Shortcuts</span>
+                <p>Light, nourishing recipes rooted in seasonal vegetables and pure mustard oil or ghee.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu" tabindex="-1" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">CURATED REGIONAL KITCHEN</span>
+          <h2 class="section-title" id="menu-heading">Explore Our Traditional Menu</h2>
+          <p class="section-desc">
+            Discover beloved everyday staples, festive pithas, and cooling summer drinks. All listed prices in Indian Rupees (&#8377;) are illustrative demo estimates and can be updated easily.
+          </p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="menu-filters" role="group" aria-label="Filter menu by category" data-reveal>
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            All <span class="filter-count" data-count="all">12</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="main-course" aria-pressed="false">
+            Main Course <span class="filter-count" data-count="main-course">4</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="traditional-meals" aria-pressed="false">
+            Traditional Meals <span class="filter-count" data-count="traditional-meals">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="sweets" aria-pressed="false">
+            Sweets <span class="filter-count" data-count="sweets">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="beverages" aria-pressed="false">
+            Beverages <span class="filter-count" data-count="beverages">2</span>
+          </button>
+        </div>
+
+        <p class="menu-filter-status" id="menu-filter-status" aria-live="polite">
+          Showing all 12 traditional dishes.
+        </p>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="menu-grid">
+          <!-- MAIN COURSE (4) -->
+          <article class="menu-card" data-category="main-course" data-price="240" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/dalma.jpg" alt="Traditional Odia Dalma cooked with split lentils and seasonal vegetables in an earthen bowl" width="1044" height="715" loading="lazy">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Dalma</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;240</span>
+              </div>
+              <p class="menu-dish-desc">
+                Wholesome yellow lentils slow-simmered with pumpkin, raw banana, papaya, and vegetables, finished with roasted cumin and ghee tempering.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main-course" data-price="210" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/santula.jpg" alt="Lightly tempered Odia Santula with boiled seasonal vegetables and panch phutana" width="1280" height="960" loading="lazy">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Santula</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;210</span>
+              </div>
+              <p class="menu-dish-desc">
+                A delicate, lightly oiled stir-fry of seasonal greens, drumstick, brinjal, and potatoes tempered gently with garlic and panch phutana.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main-course" data-price="230" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/besara.jpg" alt="Odia Besara prepared with mixed vegetables simmered in stone-ground mustard gravy" width="1280" height="851" loading="lazy">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Besara</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;230</span>
+              </div>
+              <p class="menu-dish-desc">
+                Tender country vegetables cooked in an aromatic stone-ground mustard, cumin, and garlic paste, enriched with crisp sun-dried badi.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="main-course" data-price="260" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/ghanta-tarkari.jpg" alt="Rich Odia Ghanta Tarkari medley of vegetables, black chickpeas, and grated coconut" width="1280" height="853" loading="lazy">
+              <span class="menu-category-tag">Main Course</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Ghanta Tarkari</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;260</span>
+              </div>
+              <p class="menu-dish-desc">
+                A festive medley of root vegetables, sprouted legumes, and black chickpeas spiced warmly with freshly grated coconut and roasted masala.
+              </p>
+            </div>
+          </article>
+
+          <!-- TRADITIONAL MEALS (3) -->
+          <article class="menu-card" data-category="traditional-meals" data-price="220" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/pakhala.jpg" alt="Chilled Pakhala Bhata fermented rice served with fried fish, mashed spiced potato, and green chillies" width="1280" height="960" loading="lazy">
+              <span class="menu-category-tag">Traditional Meals</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Pakhala Bhata</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;220</span>
+              </div>
+              <p class="menu-dish-desc">
+                Cooling water-soaked fermented rice tempered with curry leaves, mustard seeds, and curd, accompanied by badi chura, aloo bharta, and saga.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="traditional-meals" data-price="420" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/odia-thali.jpg" alt="Odia Special Thali featuring steamed rice, dal, mixed vegetable curry, greens, and fresh lime on a woven mat" width="1280" height="1197" loading="lazy">
+              <span class="menu-category-tag">Traditional Meals</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Odia Special Thali</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;420</span>
+              </div>
+              <p class="menu-dish-desc">
+                A complete ceremonial platter uniting steamed rice, Dalma, Besara, crisp saga bhaja, khata chutney, papad, and a traditional chhena sweet.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="traditional-meals" data-price="160" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/chakuli-pitha.jpg" alt="Soft golden-edged Odia Chakuli Pitha folded neatly on a steel plate" width="1280" height="852" loading="lazy">
+              <span class="menu-category-tag">Traditional Meals</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Chakuli Pitha</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;160</span>
+              </div>
+              <p class="menu-dish-desc">
+                Soft, fermented rice-and-black-gram crepes griddled until tender with lacy edges—traditionally paired with warm Dalma or potato curry.
+              </p>
+            </div>
+          </article>
+
+          <!-- SWEETS (3) -->
+          <article class="menu-card" data-category="sweets" data-price="180" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/chhena-poda.jpg" alt="Caramelized squares of traditional Odia Chhena Poda baked cheese dessert" width="1280" height="853" loading="lazy">
+              <span class="menu-category-tag">Sweets</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Chhena Poda</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;180</span>
+              </div>
+              <p class="menu-dish-desc">
+                Odisha's beloved slow-baked cottage cheese cake—moist and cardamom-fragrant inside with an irresistible smoky, caramelized brown crust.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="sweets" data-price="170" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/rasabali.jpg" alt="Golden brown Rasabali chhena patties soaked in saffron and cardamom thickened milk" width="1280" height="851" loading="lazy">
+              <span class="menu-category-tag">Sweets</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Rasabali</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;170</span>
+              </div>
+              <p class="menu-dish-desc">
+                Deep-fried, velvety chhena patties gently immersed in chilled, saffron-kissed thickened milk flavoured with crushed green cardamom.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="sweets" data-price="150" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/manda-pitha.jpg" alt="Steamed white Manda Pitha rice dumplings stuffed with caramelized coconut and jaggery on a banana leaf" width="1280" height="853" loading="lazy">
+              <span class="menu-category-tag">Sweets</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Manda Pitha</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;150</span>
+              </div>
+              <p class="menu-dish-desc">
+                Delicate steamed rice-flour dumplings filled with grated coconut, palm jaggery, cardamom, and crushed black pepper, served on banana leaf.
+              </p>
+            </div>
+          </article>
+
+          <!-- BEVERAGES (2) -->
+          <article class="menu-card" data-category="beverages" data-price="120" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/bela-pana.jpg" alt="Traditional Odia Bela Pana wood apple drink served in an engraved metal tumbler" width="1280" height="1280" loading="lazy">
+              <span class="menu-category-tag">Beverages</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Bela Pana</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;120</span>
+              </div>
+              <p class="menu-dish-desc">
+                Odisha's festive New Year cooler whisked from ripe wood apple pulp, fresh curd, jaggery, chhena, banana, and aromatic black pepper.
+              </p>
+            </div>
+          </article>
+
+          <article class="menu-card" data-category="beverages" data-price="110" data-reveal>
+            <div class="menu-card-media">
+              <img src="assets/images/aam-panna.jpg" alt="Chilled green mango Aam Panna garnished with fresh mint leaves" width="1280" height="960" loading="lazy">
+              <span class="menu-category-tag">Beverages</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3 class="menu-dish-name">Aam Panna</h3>
+                <span class="menu-price" title="Illustrative demo price">&#8377;110</span>
+              </div>
+              <p class="menu-dish-desc">
+                Refreshing tangy summer cooler crafted from fire-roasted raw green mangoes, roasted cumin powder, black salt, jaggery, and crushed mint.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-demo-footnote">
+          Note: Dish prices shown above (&#8377;110–&#8377;420) are illustrative sample prices for portfolio demonstration purposes only.
+        </p>
+      </div>
+    </section>
+
+    <!-- Signature Specialties Section -->
+    <section class="section section-dark" id="specialties" tabindex="-1" aria-labelledby="specialties-heading">
+      <div class="container">
+        <div class="section-header section-header-light" data-reveal>
+          <span class="section-eyebrow eyebrow-gold">SIGNATURE SPECIALTIES</span>
+          <h2 class="section-title" id="specialties-heading">Iconic Flavours of the Kitchen</h2>
+          <p class="section-desc">
+            Three enduring pillars of Odia dining—celebrating festive abundance, restorative simplicity, and unforgettable dessert craft.
+          </p>
+        </div>
+
+        <div class="specialties-list">
+          <!-- Specialty 1 -->
+          <article class="specialty-row" data-reveal>
+            <div class="specialty-media">
+              <img
+                src="assets/images/odia-thali.jpg"
+                alt="Traditional Odia Thali arranged in gleaming bowls with steamed rice, dal, and seasonal accompaniments"
+                width="1280"
+                height="1197"
+                loading="lazy"
+              >
+            </div>
+            <div class="specialty-body">
+              <span class="specialty-num">01 / SIGNATURE PLATTER</span>
+              <h3 class="specialty-title">Traditional Odia Thali</h3>
+              <p class="specialty-text">
+                A balanced culinary journey inspired by temple and home feasts alike. Every thali pairs steaming fragrant rice with comforting Dalma, crisp seasonal bhaja, tangy khata chutney, greens sautéed with garlic, and a finishing bite of pure chhena sweet.
+              </p>
+              <ul class="specialty-notes">
+                <li><strong>Serving Style:</strong> Wholesome multi-course platter</li>
+                <li><strong>Key Notes:</strong> Ghee-tempered lentils, roasted cumin &amp; seasonal greens</li>
+              </ul>
+              <a href="#reservation" class="btn btn-gold btn-sm">Reserve for This Experience</a>
+            </div>
+          </article>
+
+          <!-- Specialty 2 -->
+          <article class="specialty-row specialty-row-reverse" data-reveal>
+            <div class="specialty-media">
+              <img
+                src="assets/images/pakhala.jpg"
+                alt="Bowl of traditional Pakhala Bhata accompanied by spiced mashed potato, fried sides, and green chillies"
+                width="1280"
+                height="960"
+                loading="lazy"
+              >
+            </div>
+            <div class="specialty-body">
+              <span class="specialty-num">02 / EVERYDAY HERITAGE</span>
+              <h3 class="specialty-title">Pakhala Bhata</h3>
+              <p class="specialty-text">
+                Revered across every household in Odisha—especially through warm summer afternoons—Pakhala transforms cooked rice soaked overnight in cool water and curd into a deeply restorative meal. Served alongside smoky badi chura, aloo bharta, and crisp fried sides.
+              </p>
+              <ul class="specialty-notes">
+                <li><strong>Serving Style:</strong> Chilled &amp; lightly tempered with curry leaves</li>
+                <li><strong>Key Notes:</strong> Subtle probiotic tang, crushed badi &amp; mustard oil aroma</li>
+              </ul>
+              <a href="#menu" class="btn btn-outline-light btn-sm">View Accompaniments</a>
+            </div>
+          </article>
+
+          <!-- Specialty 3 -->
+          <article class="specialty-row" data-reveal>
+            <div class="specialty-media">
+              <img
+                src="assets/images/chhena-poda.jpg"
+                alt="Golden-brown caramelized Chhena Poda slices plated delicately"
+                width="1280"
+                height="853"
+                loading="lazy"
+              >
+            </div>
+            <div class="specialty-body">
+              <span class="specialty-num">03 / ARTISAN DESSERT</span>
+              <h3 class="specialty-title">Chhena Poda</h3>
+              <p class="specialty-text">
+                Literally "burnt cheese", Chhena Poda is Odisha's crowning contribution to Indian sweets. Freshly curdled chhena kneaded with semolina, jaggery or sugar, cashews, and cardamom is baked slowly until the exterior turns deeply caramelized while the heart stays tender.
+              </p>
+              <ul class="specialty-notes">
+                <li><strong>Serving Style:</strong> Warm or room-temperature baked slices</li>
+                <li><strong>Key Notes:</strong> Smoky caramel crust, green cardamom &amp; toasted nuts</li>
+              </ul>
+              <a href="#menu" class="btn btn-outline-light btn-sm">Explore Sweets Menu</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cultural Experience Section -->
+    <section class="section section-soft" id="culture" tabindex="-1" aria-labelledby="culture-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">CULTURAL HERITAGE</span>
+          <h2 class="section-title" id="culture-heading">More Than Food. It's Odisha.</h2>
+          <p class="section-desc">
+            Every element of our dining philosophy draws from Odisha's coastal harvests, craft traditions, and unhurried warmth.
+          </p>
+        </div>
+
+        <div class="culture-grid">
+          <article class="culture-card" data-reveal>
+            <div class="culture-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="16" stroke="#A9573A" stroke-width="1.3"/>
+                <path d="M18 7C21 11 21 15 18 18C15 15 15 11 18 7Z" stroke="#D5A34A" stroke-width="1.3"/>
+                <path d="M18 29C21 25 21 21 18 18C15 21 15 25 18 29Z" stroke="#D5A34A" stroke-width="1.3"/>
+                <path d="M7 18C11 21 15 21 18 18C15 15 11 15 7 18Z" stroke="#536B45" stroke-width="1.3"/>
+                <path d="M29 18C25 21 21 21 18 18C21 15 25 15 29 18Z" stroke="#536B45" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <h3 class="culture-title">Odisha's Food Philosophy</h3>
+            <p class="culture-text">
+              Rooted in temple culinary balance and coastal home kitchens, Odia food avoids overpowering heat in favour of clean, layered nourishment.
+            </p>
+          </article>
+
+          <article class="culture-card" data-reveal>
+            <div class="culture-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 20C7 26.5 11.9 30 18 30C24.1 30 29 26.5 29 20H7Z" stroke="#A9573A" stroke-width="1.4"/>
+                <path d="M11 15H25" stroke="#D5A34A" stroke-width="1.4" stroke-linecap="round"/>
+                <circle cx="18" cy="10" r="2.2" stroke="#536B45" stroke-width="1.3"/>
+              </svg>
+            </div>
+            <h3 class="culture-title">Warm Dining Hospitality</h3>
+            <p class="culture-text">
+              Inspired by traditional <em>Atithi Devo Bhava</em> hospitality—generous servings, calm earthen aesthetics, and unhurried conversation at the table.
+            </p>
+          </article>
+
+          <article class="culture-card" data-reveal>
+            <div class="culture-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="6" width="24" height="24" rx="2" stroke="#A9573A" stroke-width="1.3"/>
+                <path d="M6 18L18 6L30 18L18 30L6 18Z" stroke="#D5A34A" stroke-width="1.2"/>
+                <circle cx="18" cy="18" r="3" fill="#536B45"/>
+              </svg>
+            </div>
+            <h3 class="culture-title">Regional Ingredients</h3>
+            <p class="culture-text">
+              Sun-dried <em>Phula Badi</em>, freshly churned chhena, fragrant local rice varieties, drumstick, and cold-pressed mustard oil anchor every recipe.
+            </p>
+          </article>
+
+          <article class="culture-card" data-reveal>
+            <div class="culture-icon" aria-hidden="true">
+              <svg width="34" height="34" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="6" stroke="#D5A34A" stroke-width="1.4"/>
+                <path d="M18 4V8M18 28V32M4 18H8M28 18H32M8.1 8.1L11 11M25 25L27.9 27.9M27.9 8.1L25 11M11 25L8.1 27.9" stroke="#A9573A" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="culture-title">Seasonal Cooking</h3>
+            <p class="culture-text">
+              Menus shift naturally with the Odia calendar—cooling <em>Pakhala</em> and <em>Bela Pana</em> in summer, festive steamed <em>Pithas</em> in harvest months.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section" id="gallery" tabindex="-1" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">VISUAL STORIES</span>
+          <h2 class="section-title" id="gallery-heading">From the Hearth to the Table</h2>
+          <p class="section-desc">
+            Select any photograph to view it closer—celebrating Odia dishes, wood-fired preparation, earthen craft, and traditional thali plating.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/odia-thali.jpg"
+            data-caption="Traditional Odia Special Thali — Steamed rice, Dalma, seasonal curries, and greens served on a woven bamboo mat."
+            aria-label="Enlarge photo: Traditional Odia Special Thali presentation"
+            data-reveal
+          >
+            <img src="assets/images/odia-thali.jpg" alt="Traditional Odia vegetarian thali with steamed rice, dal, and seasonal curries on a woven mat" width="1280" height="1197" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Thali Presentation</span>
+              <span class="gallery-caption-text">Traditional Odia Thali</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/gallery-preparation.jpg"
+            data-caption="Traditional Hearth Cooking — Slow-simmered dishes prepared gently over an earthen wood-fired chulha."
+            aria-label="Enlarge photo: Traditional earthen hearth food preparation"
+            data-reveal
+          >
+            <img src="assets/images/gallery-preparation.jpg" alt="Cooking pot simmering over a traditional hand-built earthen chulha stove" width="1280" height="853" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Preparation</span>
+              <span class="gallery-caption-text">Earthen Chulha Cooking</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/dalma.jpg"
+            data-caption="Dalma in Terracotta — Nourishing lentils and country vegetables served warm in clay."
+            aria-label="Enlarge photo: Dalma in terracotta bowl"
+            data-reveal
+          >
+            <img src="assets/images/dalma.jpg" alt="Steaming Odia Dalma served in a handcrafted terracotta bowl" width="1044" height="715" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Traditional Dish</span>
+              <span class="gallery-caption-text">Terracotta Dalma</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/manda-pitha.jpg"
+            data-caption="Festive Manda Pitha — Steamed rice dumplings stuffed with jaggery and coconut beside earthen pottery."
+            aria-label="Enlarge photo: Festive Manda Pitha on banana leaf"
+            data-reveal
+          >
+            <img src="assets/images/manda-pitha.jpg" alt="Steamed Manda Pitha dumplings with coconut jaggery filling on banana leaf" width="1280" height="853" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Festive Sweet</span>
+              <span class="gallery-caption-text">Manda Pitha &amp; Clay Craft</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/rasabali.jpg"
+            data-caption="Kendrapara-Style Rasabali — Golden chhena patties steeped in cardamom and saffron milk."
+            aria-label="Enlarge photo: Rasabali in saffron cardamom milk"
+            data-reveal
+          >
+            <img src="assets/images/rasabali.jpg" alt="Rasabali dessert soaked in saffron and cardamom milk" width="1280" height="851" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Heritage Sweet</span>
+              <span class="gallery-caption-text">Saffron Rasabali</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item"
+            data-full="assets/images/gallery-ambience.jpg"
+            data-caption="Mati Craft &amp; Jhoti Ambience — Hand-thrown clay vessels resting beside traditional Odia floor art."
+            aria-label="Enlarge photo: Handcrafted clay pots and traditional Jhoti floor motif"
+            data-reveal
+          >
+            <img src="assets/images/gallery-ambience.jpg" alt="Handcrafted clay pots and vessels arranged beside traditional white floor pattern art" width="1280" height="960" loading="lazy">
+            <span class="gallery-overlay">
+              <span class="gallery-tag">Dining Ambience</span>
+              <span class="gallery-caption-text">Earthen Vessels &amp; Jhoti Art</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="section section-soft" id="reservation" tabindex="-1" aria-labelledby="reservation-heading">
+      <div class="container">
+        <div class="reservation-layout">
+          <div class="reservation-intro" data-reveal>
+            <span class="section-eyebrow">TABLE ENQUIRY</span>
+            <h2 class="section-title" id="reservation-heading">Your Table Awaits</h2>
+            <p class="reservation-lead">
+              Planning a quiet family lunch, a traditional thali tasting, or an evening celebration? Share your preferred date, time, and guest count below.
+            </p>
+
+            <div class="reservation-info-box">
+              <h3 class="info-box-title">Dining Notes (Demo)</h3>
+              <ul class="info-box-list">
+                <li><strong>Lunch Service:</strong> 12:00 PM – 3:30 PM (Sample hours)</li>
+                <li><strong>Dinner Service:</strong> 7:00 PM – 10:30 PM (Sample hours)</li>
+                <li><strong>Special Meals:</strong> Traditional Odia Thali &amp; Pakhala platters prepared fresh to order</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="reservation-card" data-reveal>
+            <div class="demo-banner" role="note">
+              <span class="demo-pill">DEMO FORM</span>
+              <p>
+                This is a static portfolio demonstration. Valid submissions preview how a reservation request works, but <strong>no real reservation is sent or confirmed</strong>.
+              </p>
+            </div>
+
+            <!-- Ready for backend integration (e.g., action="/api/reservations" method="POST") -->
+            <form class="reservation-form" id="reservation-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-name" class="form-label">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="res-name" name="fullName" class="form-control" placeholder="e.g. Ananya Mohanty" autocomplete="name" aria-describedby="err-res-name" required>
+                  <p class="form-error" id="err-res-name" aria-live="polite"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-phone" class="form-label">Phone Number <span class="req" aria-hidden="true">*</span></label>
+                  <input type="tel" id="res-phone" name="phone" class="form-control" placeholder="e.g. +91 98765 43210" autocomplete="tel" aria-describedby="err-res-phone" required>
+                  <p class="form-error" id="err-res-phone" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-email" class="form-label">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="res-email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" aria-describedby="err-res-email" required>
+                  <p class="form-error" id="err-res-email" aria-live="polite"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-guests" class="form-label">Number of Guests <span class="req" aria-hidden="true">*</span></label>
+                  <select id="res-guests" name="guests" class="form-control" aria-describedby="err-res-guests" required>
+                    <option value="">Select guests...</option>
+                    <option value="1 Guest">1 Guest</option>
+                    <option value="2 Guests">2 Guests</option>
+                    <option value="3 Guests">3 Guests</option>
+                    <option value="4 Guests">4 Guests</option>
+                    <option value="5 Guests">5 Guests</option>
+                    <option value="6 Guests">6 Guests</option>
+                    <option value="7+ Guests (Group Table)">7+ Guests (Group Table)</option>
+                  </select>
+                  <p class="form-error" id="err-res-guests" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date" class="form-label">Preferred Date <span class="req" aria-hidden="true">*</span></label>
+                  <input type="date" id="res-date" name="preferredDate" class="form-control" aria-describedby="err-res-date" required>
+                  <p class="form-error" id="err-res-date" aria-live="polite"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-time" class="form-label">Preferred Time <span class="req" aria-hidden="true">*</span></label>
+                  <select id="res-time" name="preferredTime" class="form-control" aria-describedby="err-res-time" required>
+                    <option value="">Select a time slot...</option>
+                    <option value="12:30 PM (Lunch)">12:30 PM (Lunch)</option>
+                    <option value="1:30 PM (Lunch)">1:30 PM (Lunch)</option>
+                    <option value="2:30 PM (Lunch)">2:30 PM (Lunch)</option>
+                    <option value="7:00 PM (Dinner)">7:00 PM (Dinner)</option>
+                    <option value="8:00 PM (Dinner)">8:00 PM (Dinner)</option>
+                    <option value="9:00 PM (Dinner)">9:00 PM (Dinner)</option>
+                  </select>
+                  <p class="form-error" id="err-res-time" aria-live="polite"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-requests" class="form-label">Special Requests <span class="optional-note">(Optional)</span></label>
+                <textarea id="res-requests" name="specialRequests" rows="3" class="form-control" placeholder="Dietary preferences, thali pre-order notes, or celebration seating..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Submit Demo Enquiry</button>
+
+              <div class="form-demo-feedback" id="reservation-feedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section" id="contact" tabindex="-1" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-eyebrow">VISIT &amp; CONNECT</span>
+          <h2 class="section-title" id="contact-heading">Contact &amp; Demo Location</h2>
+          <p class="section-desc">
+            MATI is a fictional Odia cuisine concept created for portfolio demonstration. Contact details below are clearly marked placeholders.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details-card" data-reveal>
+            <div class="contact-block">
+              <span class="contact-label">Restaurant Name</span>
+              <p class="contact-value">MATI — The Taste of Odisha</p>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">City (Demo Location Only)</span>
+              <p class="contact-value">Bhubaneswar, Odisha</p>
+              <span class="contact-hint">Street address intentionally omitted for this fictional demo.</span>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Phone (Placeholder)</span>
+              <p class="contact-value placeholder-text">+91 00000 00000</p>
+              <span class="contact-hint">Configure a real restaurant phone number before going live.</span>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Email (Placeholder)</span>
+              <p class="contact-value placeholder-text">reservations@mati-demo.example</p>
+              <span class="contact-hint">Configure a real enquiry email address before going live.</span>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Opening Hours (Sample Placeholder)</span>
+              <p class="contact-value">Tuesday – Sunday: 12:00 PM – 3:30 PM &amp; 7:00 PM – 10:30 PM</p>
+              <span class="contact-hint">Closed Mondays (Sample schedule)</span>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-label">Social Media (Placeholders)</span>
+              <div class="social-placeholder-row">
+                <span class="social-chip">Instagram (Placeholder)</span>
+                <span class="social-chip">Facebook (Placeholder)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Integration Placeholder -->
+          <div class="map-placeholder-card" data-reveal>
+            <div class="map-placeholder-frame">
+              <div class="map-pattern" aria-hidden="true"></div>
+              <div class="map-placeholder-content">
+                <span class="map-badge">FUTURE GOOGLE MAPS EMBED</span>
+                <h3 class="map-title">Bhubaneswar, Odisha</h3>
+                <p class="map-desc">
+                  This container is prepared for a live Google Maps iframe or Maps JavaScript API integration once an actual restaurant street address is configured.
+                </p>
+                <p class="map-note">No fabricated coordinates or street pin displayed.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo" aria-label="MATI – The Taste of Odisha Home">
+            <span class="brand-text">
+              <span class="brand-name footer-brand-name">MATI</span>
+              <span class="brand-tagline footer-brand-tagline">THE TASTE OF ODISHA</span>
+            </span>
+          </a>
+          <p class="footer-desc">
+            A refined culinary showcase celebrating the comfort, warmth, and cultural heritage of traditional Odia cuisine. Created as a fictional freelance portfolio demonstration.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specialties">Specialties</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reserve a Table</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact (Demo)</h3>
+          <ul class="footer-contact-list">
+            <li>Bhubaneswar, Odisha (Demo only)</li>
+            <li>Phone: +91 00000 00000 (Placeholder)</li>
+            <li>Email: reservations@mati-demo.example</li>
+            <li>Hours: Tue–Sun, 12:00 PM – 10:30 PM</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Social (Placeholders)</h3>
+          <ul class="footer-links">
+            <li><a href="#contact">Instagram — Not configured</a></li>
+            <li><a href="#contact">Facebook — Not configured</a></li>
+            <li><a href="#contact">Google Maps — Pending address</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> MATI – The Taste of Odisha. Fictional Portfolio Demonstration.
+        </p>
+        <p class="footer-craft">
+          Built with HTML5, CSS3 &amp; Vanilla JavaScript.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    hidden
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Accessible Gallery Lightbox Modal -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Gallery Image Preview" aria-hidden="true" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img src="" alt="" id="lightbox-img" class="lightbox-img">
+          <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+        </figure>
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
